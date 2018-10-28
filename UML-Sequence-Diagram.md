@@ -1,1 +1,1 @@
-insert pic
+![](https://github.com/MathiasFJ96/quiz-client/blob/master/SequenceDiagram.png)
