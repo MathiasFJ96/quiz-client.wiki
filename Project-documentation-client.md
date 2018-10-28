@@ -16,3 +16,7 @@
  - input from user
  - Question database moved to client
  - Question class updated
+4.
+- input only allowes abcd and y/n otherwise ask for new input
+- feedback to the player (waiting for players to answer)
+- printing result 
