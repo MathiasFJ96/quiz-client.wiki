@@ -1,1 +1,1 @@
-![](https://github.com/MathiasFJ96/quiz-client/blob/master/QuizGame_Client_ClassDiagram.png)
+![](https://github.com/MathiasFJ96/quiz-client/blob/master/Quizgame_ClassDiagram_Client.png)
